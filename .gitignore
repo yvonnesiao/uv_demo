@@ -1,0 +1,8 @@
+
+# Python and sensitive files
+.env
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+music_db_dump.sql
