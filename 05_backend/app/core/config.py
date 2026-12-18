@@ -15,9 +15,12 @@ class Settings(BaseSettings):
     DATABASE_PORT: int = 5432
     DATABASE_NAME: str = "music_database"
 
-    VECTOR_DATABASE_URL:str = "http://localhost:6333"
-    COLLECTION_NAME_SONG:str = "song_features"
-    COLLECTION_NAME_USER_HISTORY:str = "user_song_vectors"
+    VECTOR_DATABASE_URL: str = "http://localhost:6333"
+    VECTOR_DATABASE_API_KEY: str | None = None
+
+    COLLECTION_NAME_SONG: str = "song_features"
+    COLLECTION_NAME_USER_HISTORY: str = "user_song_vectors"
+
 
     @property
     def DATABASE_URL(self) -> str:
